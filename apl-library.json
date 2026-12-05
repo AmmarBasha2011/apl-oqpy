@@ -1,0 +1,20 @@
+{
+  "name": "oqpy",
+  "package": "oqpy",
+  "version": "1.0.0",
+  "title": "مكتبة oqpy — مكتبة oqpy للغة APL للغة APL",
+  "description": "مكتبة oqpy للغة APL. كلمات عربية للغة APL تلف حزمة oqpy.",
+  "entry": "oqpy_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "oqpy"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "oqpy"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-oqpy"
+}
