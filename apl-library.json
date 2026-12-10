@@ -3,7 +3,7 @@
  "package": "oqpy",
  "version": "1.0.0",
  "title": "مكتبة oqpy للغة APL",
- "description": "مكتبة oqpy للغة APL. كلمات عربية للغة APL تلف حزمة oqpy.",
+ "description": "توليد برامج الكم بصيغة OpenQASM بأسماء عربية: البرنامج والنبضات والأنواع.",
  "entry": "oqpy_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
